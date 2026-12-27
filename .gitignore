@@ -1,0 +1,10 @@
+/build/
+/runs/
+*.log
+*.o
+*.dSYM/
+.DS_Store
+__pycache__/
+xhpcg
+HPCG-Benchmark_*.txt
+hpcg20*.txt
